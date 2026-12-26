@@ -57,7 +57,7 @@
 	 {
 		"columnNumber": 16,
 		"era": "Information era",
-		"techCost": 9680,
+		"techCost": 15000,
 		"buildingCost": 750,
 		"wonderCost": 1250,
 		"techs": [
@@ -97,8 +97,8 @@
 	{
         	"columnNumber": 17,
         	"era": "Information era",
-        	"techCost": 9800,
-       		"buildingCost": 750,
+        	"techCost": 15000,
+       		"buildingCost": 900,
         	"wonderCost": 1250,
         	"techs": [
             			{
@@ -143,8 +143,8 @@
 	{
         	"columnNumber": 18,
         	"era": "Future era",
-        	"techCost": 9950,
-       		"buildingCost": 750,
+        	"techCost": 16000,
+       		"buildingCost": 1000,
         	"wonderCost": 1250,
         	"techs": [
             			{
@@ -183,8 +183,8 @@
 	{
         	"columnNumber": 19,
         	"era": "Future era",
-        	"techCost": 10150,
-       		"buildingCost": 750,
+        	"techCost": 17000,
+       		"buildingCost": 1000,
         	"wonderCost": 1250,
         	"techs": [
             			{
@@ -223,9 +223,9 @@
 	{
         	"columnNumber": 20,
         	"era": "Future era",
-        	"techCost": 10300,
-       		"buildingCost": 750,
-        	"wonderCost": 1500,
+        	"techCost": 20000,
+       		"buildingCost": 1800,
+        	"wonderCost": 2500,
         	"techs": [
             			{
                 		"name": "Designer Lifeforms",
@@ -269,9 +269,9 @@
 	{
         	"columnNumber": 21,
         	"era": "Future era",
-        	"techCost": 10500,
-       		"buildingCost": 850,
-        	"wonderCost": 1500,
+        	"techCost": 25000,
+       		"buildingCost": 2000,
+        	"wonderCost": 2800,
         	"techs": [
             			{
                 		"name": "Terraforming",
@@ -315,8 +315,8 @@
 	{
         	"columnNumber": 22,
         	"era": "Future era",
-        	"techCost": 10750,
-       		"buildingCost": 900,
+        	"techCost": 30000,
+       		"buildingCost": 2500,
         	"wonderCost": 1750,
         	"techs": [
             			{
@@ -343,7 +343,7 @@
 	{
         	"columnNumber": 23,
         	"era": "Future era",
-        	"techCost": 11000,
+        	"techCost": 35000,
         	"buildingCost": 750,
        		"wonderCost": 1250,
         		"techs": [
