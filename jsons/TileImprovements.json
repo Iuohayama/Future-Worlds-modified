@@ -2,23 +2,23 @@
   	{
 		"name": "Arcology",
 		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow", "Jungle", "Forest", "Marsh", "Hill"],
-		"food": 2,
-    	"gold": 2,
+		"food": 70,
+    	"gold": 25,
 		"turnsToBuild": 7,
 		"techRequired": "Arcologies",
-		"uniques": ["[+1 Gold, +1 Food] for each adjacent [City center]", "[+2 Gold] from [Coastal] tiles", "Gives a defensive bonus of [100]%", "Only available <with [0] to [0] neighboring [Arcology] tiles>",
-			"Pillaging this improvement yields approximately [+20 Gold]"],
+		"uniques": ["[+10 Gold, +70 Food] for each adjacent [City center]", "[+20 Gold] from [Coastal] tiles", "Gives a defensive bonus of [100]%", "Only available <with [0] to [0] neighboring [Arcology] tiles>",
+			"Pillaging this improvement yields approximately [+200 Gold]"],
 		"shortcutKey": "A"
 	},
   {
 		"name": "Communications Array",
 		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Desert", "Tundra", "Snow", "Jungle", "Forest", "Marsh"],
-    	"gold": 1,
+    	"gold": 10,
 		"turnsToBuild": 7,
 		"techRequired": "Mobile Tactics",
-		"uniques": ["[+1 Science] <after discovering [Distributed Computing]>", "[+1 Science] <after adopting [Free Thought]>",
+		"uniques": ["[+3 Science] <after discovering [Distributed Computing]>", "[+2 Science] <after adopting [Free Thought]>",
 			"[+1 Culture] <after discovering [Memetics]>", "Only available <with [0] to [0] neighboring [Communications Array] tiles>",
-			"Pillaging this improvement yields approximately [+20 Gold]"],
+			"Pillaging this improvement yields approximately [+50 Gold]"],
 		"shortcutKey": "C"
 	},
    {
@@ -26,10 +26,10 @@
 		"terrainsCanBeBuiltOn": ["Grassland", "Plains", "Jungle", "Forest", "Marsh"],
     	"gold": 1,
     	"culture": 1,
-    	"food": 1,
+    	"food": 50,
 		"turnsToBuild": 7,
 		"techRequired": "Memetics",
-		"uniques": ["[+1 Food] <after discovering [Biomodification]>", "[+1 Culture] from [Fresh water] tiles", "Pillaging this improvement yields approximately [+20 Gold]"],
+		"uniques": ["[+10 Food] <after discovering [Biomodification]>", "[+1 Culture] from [Fresh water] tiles", "Pillaging this improvement yields approximately [+50 Gold]"],
 		"shortcutKey": "E"
 	},
   //Fungal Growth
