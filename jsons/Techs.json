@@ -40,7 +40,7 @@
 				"name": "Satellites",
 				"row": 7,
 				"prerequisites": ["Rocketry"],
-				"uniques": ["Reveals the entire map"],"[+20] Sight for all units",
+				"uniques": ["Reveals the entire map"],
 				"quote": "'Now, somehow, in some new way, the sky seemed almost alien.' - Lyndon B. Johnson"
 			},
 			
