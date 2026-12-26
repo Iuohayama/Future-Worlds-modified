@@ -672,6 +672,21 @@
 		"requiredTech": "Nanotechnology",
 		"uniques": ["May Paradrop to [Land] tiles up to [40] tiles away <in [{Friendly} {Land}] tiles>","No movement cost to pillage"],
 		"attackSound": "machinegun"
+		},							
+	{
+		"name": "Orbital Strike",
+		"unitType": "Missile",
+		"movement": 1,
+		"strength": 15000,
+		"rangedStrength": 15000,
+		"range": 150,
+		"cost": 7000,
+		"requiredTech": "Nuclear Fusion",
+		"uniques": ["Nuclear weapon of Strength [20]",
+		"Blast radius [4]",
+		"Consumes [2] [Aluminum]"
+		],	
+		"attackSound": "nuke"		
 	},
 	//Spaceship parts
 		{
