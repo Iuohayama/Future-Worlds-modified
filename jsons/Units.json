@@ -202,7 +202,8 @@
 		"upgradesTo": "Guided Missile",
 		"uniques": ["Nuclear weapon of Strength [4]",
 		"Blast radius [2]",
-		"Consumes [1] [Uranium]",
+		"Consumes [1] [Uranium]"
+		],	
 		"attackSound": "nuke"
 	},
 		{
