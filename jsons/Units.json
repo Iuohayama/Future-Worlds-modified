@@ -205,7 +205,7 @@
 		"Blast radius [2]",
 		"Consumes [1] [Uranium]",
 		"attackSound": "nuke"
-	},		
+	},
 		{
         	"name": "Guided Missile",
        		"unitType": "Missile",
