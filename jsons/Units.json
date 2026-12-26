@@ -417,12 +417,12 @@
 	{
 		"name": "Xinyuan Mecha",
 		"unitType": "Gunpowder",
-		"movement": 13,
+		"movement": 15,
 		"strength": 3000,
 		"cost": 900,
 		"requiredTech": "Adamantium",
 		"uniques": ["Never appears as a Barbarian unit"],
-		"attackSound": "artillery",	
+		"attackSound": "jetgun",	
 		"uniqueTo": "China",
 		"replaces": "Battlesuit"
 	},
@@ -556,7 +556,7 @@
 		{
         	"name": "Hypervelocity Missile",
        		"unitType": "Missile",
-        	"strength": 1000,
+        	"strength": 1200,
 			"movement": 2,
         	"rangedStrength": 1200,
         	"range": 20,
