@@ -201,7 +201,6 @@
 		"requiredTech": "Advanced Ballistics",
 		"upgradesTo": "Guided Missile",
 		"uniques": ["Nuclear weapon of Strength [4]",
-		"Only available <if [Nuclear Testing Site] is constructed>",
 		"Blast radius [2]",
 		"Consumes [1] [Uranium]",
 		"attackSound": "nuke"
