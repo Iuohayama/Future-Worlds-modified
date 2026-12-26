@@ -13,11 +13,11 @@
   },
   {
     "name": "Nanoswarm",
-    "uniques": ["Comment [Friendly units heal 10 HP when next to this unit]", "Comment [Enemy units take 10 damage when next to this unit]"]
+    "uniques": ["Comment [Friendly units heal 10 HP when next to this unit]", "Comment [Enemy units take 15 damage when next to this unit]"]
   },
   {
     "name": "Command Nexus",
-    "uniques": ["[-15]% Strength bonus for [Hostile] units within [2] tiles"]
+    "uniques": ["[-30]% Strength bonus for [Hostile] units within [5] tiles"]
   }
 
 ]
