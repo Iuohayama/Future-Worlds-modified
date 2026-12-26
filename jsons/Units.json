@@ -415,7 +415,7 @@
 		"attackSound": "machinegun"
 		},
 	{
-		"name": "Xinyuan Mecha",
+		"name": "Xuanyuan Mecha",
 		"unitType": "Gunpowder",
 		"movement": 15,
 		"strength": 3000,
