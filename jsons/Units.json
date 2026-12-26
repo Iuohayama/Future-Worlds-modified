@@ -413,6 +413,16 @@
 		"cost": 1200,
 		"requiredTech": "Adamantium",
 		"attackSound": "machinegun"
+		},
+	{
+		"name": "Xinyuan Mecha",
+		"unitType": "Gunpowder",
+		"movement": 13,
+		"strength": 3000,
+		"cost": 900,
+		"requiredTech": "Adamantium",
+		"attackSound": "artillery"
+	},		
 	},
 		{
         	"name": "Biodrone",
