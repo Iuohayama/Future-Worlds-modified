@@ -421,7 +421,7 @@
 		"strength": 3000,
 		"cost": 900,
 		"requiredTech": "Adamantium",
-		"uniques": ["Never appears as a Barbarian unit"],["Can move after attacking"],
+		"uniques": ["Never appears as a Barbarian unit"],
 		"attackSound": "artillery",	
 		"uniqueTo": "China",
 		"replaces": "Battlesuit"
